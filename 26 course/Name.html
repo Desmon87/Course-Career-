@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Pricing Table</title>
+
+    <style>
+        body {
+            background: #f5f5f5;
+            text-align: center;
+            font-family: Arial, sans-serif;
+        }
+
+        .pro {
+            border: 2px solid blue;
+        }
+
+        h2,
+        strong {
+            font-size: 20px;
+            color: #000;
+        }
+
+        .text-gray {
+            color: gray;
+        }
+
+        ul {
+            list-style: none;
+            padding: 0;
+            text-align: left;
+        }
+
+        li {
+            padding: 12px 0;
+            border-bottom: 1px solid #ddd;
+        }
+
+        button {
+            width: 100%;
+            padding: 15px;
+            margin-top: 20px;
+            border-radius: 10px;
+            border: 1px solid gray;
+            font-weight: 700;
+        }
+
+        .pro button {
+            background: blue;
+            color: white;
+            border: none;
+        }
+
+        .amount {
+            font-size: 2rem;
+        }
+
+        .section-flex {
+            display: flex;
+            flex-direction: row;
+            justify-content: center;
+            align-items: center;
+            gap: 2rem;
+        }
+
+        del {
+            color: rgba(0, 0, 0, 0.173);
+        }
+
+        del::before {
+            content: "✗ ";
+            color: red;
+            font-weight: 600;
+        }
+
+        li::before {
+            content: "✓ ";
+            color: rgb(27, 164, 27);
+            font-weight: 600;
+        }
+
+        .card {
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            padding: 2rem;
+            border-radius: 1rem;
+            max-width: 21vw;
+            box-shadow: 2px 2px 3rem #ddd;
+        }
+
+        .enterprise {
+            width: 350px;
+            height: 730px;
+            background: #f5f5f5;
+            border-radius: 20px;
+            text-align: center;
+            padding: 40px;
+            font-family: Arial, sans-serif;
+        }
+
+        .title {
+            font-size: 38px;
+            font-weight: bold;
+            color: #16213e;
+            margin-top: 20px;
+        }
+
+        .price {
+            margin-top: 40px;
+            color: #16213e;
+            font-size: 20px;
+        }
+
+        .amount {
+            font-size: 62px;
+            font-weight: bold;
+        }
+
+        .description {
+            margin-top: 30px;
+            font-size: 18px;
+            color: #6b7280;
+            line-height: 1.5;
+        }
+
+        .features {
+            margin-top: 50px;
+            text-align: left;
+            font-size: 18px;
+            color: #4b5563;
+        }
+
+        .features div {
+            padding: 18px 0;
+        }
+
+        .features hr {
+            border: none;
+            border-top: 1px solid #e5e7eb;
+        }
+
+        .button {
+            margin-top: 60px;
+            border: 2px solid #d1d5db;
+            border-radius: 12px;
+            padding: 20px;
+            text-align: center;
+            font-size: 18px;
+            font-weight: bold;
+            color: #374151;
+        }
+    </style>
+</head>
+
+<body>
+    <section class="section-flex">
+        <!-- Basic -->
+        <div class="card text-gray">
+            <h2 id="Htwo">Basic</h2>
+            <div class="price">
+                <strong class="amount">$19</strong>/mo
+            </div>
+            <p id="P">Essential features for individuals and small setups.</p>
+
+            <ul>
+                <li>1 User Account</li>
+                <li>10 GB Storage</li>
+                <li>Email Support</li>
+                <del>Custom Domain</del>
+            </ul>
+
+            <button>Get Started</button>
+        </div>
+
+        <!-- Pro -->
+        <div class="card pro text-gray">
+            <h2>Pro</h2>
+            <div class="price">
+                <strong class="amount">$49</strong>/mo
+            </div>
+            <p>Perfect for growing teams requiring advanced features.</p>
+
+            <ul>
+                <li>5 User Accounts</li>
+                <li>50 GB Storage</li>
+                <li>24/7 Priority Support</li>
+                <li>Custom Domain</li>
+            </ul>
+
+            <button>Upgrade to Pro</button>
+        </div>
+        <div class="enterprise">
+
+            <div class="title">Enterprise</div>
+
+            <div class="price">
+                <span class="amount">$99</span>/mo
+            </div>
+
+            <div class="description">
+                Full capabilities built for large scale corporations.
+            </div>
+
+            <div class="features">
+                <div>✔ Unlimited Users</div>
+                <hr>
+
+                <div>✔ 500 GB Storage</div>
+                <hr>
+
+                <div>✔ Dedicated Account Manager</div>
+                <hr>
+
+                <div>✔ Custom Domain</div>
+                <hr>
+            </div>
+
+            <div class="button">
+                Contact Sales
+            </div>
+
+        </div>
+    </section>
+    <script src="test.js"></script>
+</body>
+
+</html>
